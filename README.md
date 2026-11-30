@@ -1,9 +1,11 @@
 
 # Hi, I'm Sandhanaraj Navin 👋
 
-### Software Engineer | AI Engineer | Full-Stack Developer
+### Forward Deployed Engineer (FDE) | AI Engineer | Full-Stack Developer
 
-I build software products that bring together strong engineering foundations and practical AI capabilities. My interests span AI-powered applications, LLM-based systems, retrieval architectures, backend engineering, and modern web development.
+I bridge the gap between complex business problems and production-ready technology by designing, building, and deploying intelligent software solutions.
+
+My work spans AI engineering, agentic systems, LLM-powered applications, backend architecture, and full-stack development, with a focus on translating real-world requirements into scalable solutions.
 
 [GitHub](https://github.com/SandhanarajNavin) · [LinkedIn](https://www.linkedin.com/in/sandhanaraj-navin-613822225/)
 
@@ -11,10 +13,11 @@ I build software products that bring together strong engineering foundations and
 
 ## About Me
 
-- Software engineer with experience building and integrating end-to-end applications.
-- Interested in designing and developing production-oriented AI applications and intelligent workflows.
-- Enjoy working across frontend, backend, databases, cloud infrastructure, and AI integrations.
-- Currently deepening my understanding of LLM systems, agentic workflows, retrieval, and AI system architecture.
+- Forward Deployed Engineer focused on building and deploying AI-native applications.
+- Experienced in translating business requirements into technical solutions and production-ready systems.
+- Building LLM-powered applications, RAG pipelines, and agentic workflows.
+- Working across frontend, backend, databases, cloud infrastructure, and AI integrations.
+- Focused on system architecture, enterprise integrations, and reliable AI deployments.
 
 ## Technical Skills
 
@@ -24,11 +27,11 @@ I build software products that bring together strong engineering foundations and
 
 **Backend:** FastAPI, Node.js, REST APIs
 
-**AI & LLM:** OpenAI APIs, Gemini, LangChain, LangGraph, LlamaIndex, RAG, embeddings, semantic search
+**AI & LLM:** OpenAI APIs, Gemini, LangChain, LangGraph, LlamaIndex, RAG, embeddings, semantic search, Agentic AI
 
-**Databases & Search:** PostgreSQL, pgvector, DynamoDB, ChromaDB
+**Databases & Search:** PostgreSQL, pgvector, DynamoDB, ChromaDB, Pinecone, Vertex AI Vector Search
 
-**Cloud & Tools:** AWS, Google Cloud, Docker, Git
+**Cloud & Infrastructure:** AWS, Google Cloud, Docker, Serverless Architecture, Git
 
 ---
 
@@ -54,14 +57,14 @@ A modern marketing website for a lakeside café, built with a component-driven a
 
 ---
 
-## Currently Exploring
+## Engineering Focus
 
-- Agentic AI and multi-agent orchestration
-- LLM application architecture and evaluation
-- Retrieval-Augmented Generation and advanced retrieval strategies
-- Model Context Protocol (MCP)
-- Vector search and embedding systems
-- Scalable backend and cloud-native architecture
+- **Forward Deployed Engineering:** Translating customer and business requirements into deployable technical solutions.
+- **AI Engineering:** LLM applications, RAG pipelines, semantic retrieval, and AI integrations.
+- **Agentic Systems:** Multi-agent workflows, orchestration, tool calling, and intelligent automation.
+- **Backend Architecture:** Scalable APIs, asynchronous processing, database design, and service architecture.
+- **Full-Stack Engineering:** End-to-end application development and system integration.
+- **Cloud Engineering:** Serverless systems, cloud infrastructure, deployment, and enterprise integrations.
 
 ---
 
@@ -86,6 +89,6 @@ A modern marketing website for a lakeside café, built with a component-driven a
 
 <div align="center">
 
-*Building useful things, learning continuously, and turning ideas into working software.*
+*Engineering intelligent solutions. Turning real-world problems into production-ready systems.*
 
 </div>
